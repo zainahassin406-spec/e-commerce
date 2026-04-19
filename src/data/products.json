@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Rainbow Lollipop Pack",
+    "category": "Lollipops",
+    "price": 5.99,
+    "image": "https://images.unsplash.com/photo-1581798459219-318e76aecc7b?w=400&q=80",
+    "description": "A vibrant pack of 20 rainbow-colored lollipops in assorted fruit flavors. Each swirl lollipop is made with real fruit juice and natural colors. Perfect for parties, gifts, or a sweet treat anytime. Individually wrapped for freshness. Flavors include strawberry, orange, lemon, grape, and watermelon.",
+    "badge": "Best Seller",
+    "stock": 200
+  },
+  {
+    "id": 2,
+    "name": "Chocolate Truffle Box",
+    "category": "Chocolates",
+    "price": 18.99,
+    "image": "https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400&q=80",
+    "description": "A luxurious assortment of 16 handcrafted chocolate truffles made from premium Belgian dark and milk chocolate. Each truffle is filled with rich ganache in flavors including hazelnut, raspberry, salted caramel, and vanilla. Presented in an elegant gift box.",
+    "badge": "Popular",
+    "stock": 150
+  },
+  {
+    "id": 3,
+    "name": "Sour Worm Gummies",
+    "category": "Gummies",
+    "price": 4.49,
+    "image": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=400&q=80",
+    "description": "Tangy and chewy sour worm gummies in a rainbow of flavors. Each bag contains 30 individually sized sour worms coated in a citric sugar blend. Flavors include blue raspberry, cherry, watermelon, lemon, and green apple. A classic treat for all ages.",
+    "badge": null,
+    "stock": 500
+  },
+  {
+    "id": 4,
+    "name": "Cotton Candy Cloud Jar",
+    "category": "Novelty",
+    "price": 8.99,
+    "image": "https://images.unsplash.com/photo-1562887245-1a0e3e02dbfb?w=400&q=80",
+    "description": "Fluffy artisan cotton candy packed into a reusable mason jar. Available in three magical flavors: classic pink vanilla, blueberry blast, and strawberry cloud. Made fresh weekly with no artificial preservatives. Great for parties, photo props, or an indulgent snack.",
+    "badge": "New",
+    "stock": 60
+  },
+  {
+    "id": 5,
+    "name": "Gummy Bear Mega Bag",
+    "category": "Gummies",
+    "price": 7.99,
+    "image": "https://images.unsplash.com/photo-1574452783745-c4f769ef1b0c?w=400&q=80",
+    "description": "A whopping 500g bag of classic chewy gummy bears in 6 irresistible fruit flavors. Made with real fruit juice and pectin for a softer, jelly-like texture. Flavors include cherry, orange, lemon, pineapple, strawberry, and raspberry. No artificial colors.",
+    "badge": null,
+    "stock": 350
+  },
+  {
+    "id": 6,
+    "name": "Candy Cane Bundle",
+    "category": "Lollipops",
+    "price": 6.49,
+    "image": "https://images.unsplash.com/photo-1607344645866-009c320b63e0?w=400&q=80",
+    "description": "A classic set of 12 individually wrapped candy canes in peppermint and seasonal flavors. Made with real peppermint extract for an authentic refreshing taste. Each cane is 6 inches long and striped red and white. Perfect for holiday decorating or gifting.",
+    "badge": null,
+    "stock": 280
+  },
+  {
+    "id": 7,
+    "name": "Dark Chocolate Bar 85%",
+    "category": "Chocolates",
+    "price": 4.99,
+    "image": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=400&q=80",
+    "description": "A rich, intense 85% dark chocolate bar sourced from single-origin Ecuadorian cacao beans. Notes of berries and earthy warmth with a smooth, clean finish. Vegan, gluten-free, and free of soy lecithin. Each bar is 100g and wrapped in beautiful foil packaging.",
+    "badge": "Sale",
+    "stock": 180
+  },
+  {
+    "id": 8,
+    "name": "Fruit Hard Candy Mix",
+    "category": "Hard Candy",
+    "price": 5.49,
+    "image": "https://images.unsplash.com/photo-1527661591914-a08ef0a1c18c?w=400&q=80",
+    "description": "A colorful mix of 100 individually wrapped fruit-flavored hard candies in a resealable bag. Long-lasting flavors including watermelon, mango, kiwi, passion fruit, and cherry. Each candy is sugar-coated for an extra crunch on the outside with a burst of flavor inside.",
+    "badge": null,
+    "stock": 400
+  },
+  {
+    "id": 9,
+    "name": "Candy Gift Hamper",
+    "category": "Novelty",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=400&q=80",
+    "description": "The ultimate candy lover's dream gift hamper featuring 8 different confections. Includes gummy bears, chocolate truffles, sour worms, lollipops, hard candies, marshmallows, toffees, and a cotton candy jar. Beautifully arranged in a reusable wicker basket. Perfect for birthdays, holidays, or just because.",
+    "badge": "Essential",
+    "stock": 40
+  },
+  {
+    "id": 10,
+    "name": "Fizzy Sherbet Dips",
+    "category": "Hard Candy",
+    "price": 3.99,
+    "image": "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=400&q=80",
+    "description": "Nostalgic fizzy sherbet dip sticks with a candy lollipop for dipping. Three flavors in each pack: strawberry, cola, and lemon. The sherbet fizzes on your tongue for a thrilling sweet-sour sensation. Individually packaged in 10 packs per box. A retro treat loved by kids and adults alike.",
+    "badge": "Popular",
+    "stock": 120
+  },
+  {
+    "id": 11,
+    "name": "Marshmallow Pops",
+    "category": "Novelty",
+    "price": 6.99,
+    "image": "https://images.unsplash.com/photo-1519869325930-281384150729?w=400&q=80",
+    "description": "Soft, pillowy marshmallows on a stick dipped in white chocolate and decorated with colorful sprinkles. Available in strawberry, vanilla, and chocolate flavors. Each pop is individually cellophane-wrapped and tied with a ribbon. A delightful party favor or gift idea. 6 pops per box.",
+    "badge": null,
+    "stock": 75
+  },
+  {
+    "id": 12,
+    "name": "Toffee Caramel Selection",
+    "category": "Chocolates",
+    "price": 12.99,
+    "image": "https://images.unsplash.com/photo-1499195333224-3ce974eecb47?w=400&q=80",
+    "description": "A premium selection of 20 individually wrapped soft toffees and caramels made with real butter and cream. Flavors include original butter toffee, chocolate caramel, sea salt caramel, and cream vanilla. Slow-cooked in small batches for an authentic artisan quality. Presented in a decorative tin.",
+    "badge": "New",
+    "stock": 90
+  },
+  {
+    "id": 13,
+    "name": "Watermelon Gummy Rings",
+    "category": "Gummies",
+    "price": 4.99,
+    "image": "https://images.unsplash.com/photo-1560343787-a7fa963e3dba?w=400&q=80",
+    "description": "Jumbo watermelon-flavored gummy rings with a sweet green exterior and a tangy red center. Made with real fruit flavoring and a gelatin-free pectin base for a vegetarian-friendly option. Each bag contains 25 large rings. Great for sharing at the movies or as a fun snack.",
+    "badge": null,
+    "stock": 210
+  },
+  {
+    "id": 14,
+    "name": "Chocolate Covered Pretzels",
+    "category": "Chocolates",
+    "price": 9.99,
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&q=80",
+    "description": "Crunchy salted mini pretzels dipped in smooth milk and white chocolate, then finished with festive sprinkles. The perfect salty-sweet combination in every bite. Each bag contains approximately 30 pretzel pieces. Great for parties, movie nights, or gifting. Made with high-quality couverture chocolate.",
+    "badge": null,
+    "stock": 160
+  },
+  {
+    "id": 15,
+    "name": "Bubblegum Chews Pack",
+    "category": "Hard Candy",
+    "price": 3.49,
+    "image": "https://images.unsplash.com/photo-1616485823678-5d2d99d9bb60?w=400&q=80",
+    "description": "A retro pack of 40 individually wrapped bubble gum chews in classic flavors including original bubblegum, strawberry, grape, and watermelon. Extra-long lasting flavor with a super soft chew. Individually wrapped twist ties for easy sharing. Gluten-free and peanut-free.",
+    "badge": null,
+    "stock": 300
+  },
+  {
+    "id": 16,
+    "name": "Unicorn Pop Assortment",
+    "category": "Lollipops",
+    "price": 14.99,
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?w=400&q=80",
+    "description": "A magical set of 12 unicorn-themed swirl lollipops in pastel colors with sparkle sugar coating. Each lollipop is a unique blend of two flavors swirled together including cotton candy & vanilla, strawberry & cream, and blueberry & lemon. Individually wrapped and perfect for unicorn-themed parties or gifting.",
+    "badge": "Best Seller",
+    "stock": 85
+  }
+]
